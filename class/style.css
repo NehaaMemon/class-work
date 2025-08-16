@@ -1,0 +1,106 @@
+/* Custom CSS for the landing page */
+
+/* General Body and Font Styles */
+body {
+    font-family: Arial, sans-serif; /* You may need to change this to the specific font from the image */
+}
+
+.navbar {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+.navbar-nav .nav-link {
+    color: #495057; /* Dark gray for navigation links */
+    font-weight: 500;
+    margin-left: 1.5rem;
+}
+
+.navbar-brand img {
+  width: 116;
+height: 26;
+top: 39px;
+left: 117px;
+
+opacity: 1;
+gap: 10px;
+
+}
+
+/* Hero Section Styling */
+.hero-section {
+    background: linear-gradient(154deg, #eeedef 60%, #a056d4 107%); /* Light purple to white gradient */
+    min-height: 80vh; /* Adjust height as needed */
+    display: flex;
+    align-items: center;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+.text-content h1 {
+    font-size: 3.5rem; 
+    line-height: 1.2;
+    color: #2c0b4e;
+}
+
+.text-content p {
+    color: #6c757d;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.purple-text {
+    color: #7f39b6; 
+}
+
+
+.custom-btn {
+    background: linear-gradient(90deg, #5648e6 0%, #a056d4 100%)!important;
+    border-color: #6a40a8;
+    padding: 0.75rem 2.5rem;
+    font-size: 1rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.custom-btn:hover {
+    background-color: #55338c;
+    border-color: #55338c;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.btn-primary {
+    background-color: #6a40a8;
+    border-color: #6a40a8;
+}
+
+.btn-primary:hover {
+    background-color: #55338c;
+    border-color: #55338c;
+}
+
+/* Image Styling */
+.image-content {
+    position: relative;
+    text-align: center;
+}
+
+.laptop-image {
+    width: 100%;
+    max-width: 600px; /* Adjust as needed */
+    height: auto;
+  
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .text-content {
+        text-align: center;
+        margin-bottom: 3rem;
+    }
+    .image-content {
+        margin-top: 3rem;
+    }
+}
